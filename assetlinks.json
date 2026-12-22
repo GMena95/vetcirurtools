@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "gmena.vetanest",
+        "sha256_cert_fingerprints": ["33:5C:A0:EA:76:3C:83:28:00:77:2B:31:E5:B0:13:F4:97:4F:AA:60:E6:49:6C:FD:23:BE:EA:52:26:85:83:51"]
+      }
+    }]
