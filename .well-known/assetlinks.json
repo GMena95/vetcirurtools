@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "gmena.vetcirurools",
-        "sha256_cert_fingerprints": ["76:A0:CA:A1:2C:77:C2:AA:70:13:3B:68:42:48:7E:91:B4:96:60:C5:85:D5:13:56:84:23:30:D1:59:1F:D0:26"]
+        "package_name": "gmena.vetools",
+        "sha256_cert_fingerprints": ["91:52:20:67:21:B6:7A:13:F5:37:92:9A:44:8E:A2:6F:78:48:00:E1:E2:50:3F:37:FB:D4:A8:07:D8:A0:85:FF"]
       }
     }]
